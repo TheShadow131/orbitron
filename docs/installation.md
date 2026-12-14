@@ -54,7 +54,12 @@ After installing the prerequisites, follow these steps to install Orbitron on Wi
    ```cmd
    uv sync
    ```
-5. Verify the installation by running:
+5. Copy `.env` file:
+   ```cmd
+   copy .env.example .env
+   ```
+6. Set up enviroment variables, modify `.env` file with your favorite text editor.
+7. Verify the installation by running:
    ```cmd
    uv run python -m orbitron
    ```
@@ -85,7 +90,7 @@ Follow the instructions on the [official UV documentation](https://docs.astral.s
 **Note:** If you install uv and your Python version is lower than 3.13, you can use it to install the required Python version using the command:
 
 ```bash
-uv install python 3.13
+uv python install 3.13
 ```
 
 ### Installing Orbitron on Linux
@@ -105,7 +110,16 @@ After installing the prerequisites, follow these steps to install Orbitron on Li
    ```bash
    uv sync
    ```
-5. Verify the installation by running:
+5. Copy `.env` file:
+   ```bash
+   cp .env.example .env
+   ```
+6. Set up enviroment variables:
+   ```bash
+   nano .env 
+   ```
+   **Note:** You can use any text editor for this step. `Nano` is only a example text editor for this documentation.
+7. Verify the installation by running:
    ```bash
    uv run python -m orbitron
    ```
