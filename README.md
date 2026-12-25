@@ -19,12 +19,30 @@ Install uv using the [official instructions](https://docs.astral.sh/uv/getting-s
 uv sync
 ```
 
-4. Run the package:
+4. Copy and configure environment variables:
+
+Windows:
+```cmd
+copy .env.example .env
+```
+
+Open `.env` and replace the example value with your Discord bot token.
+
+Linux:
+```bash
+cp .env.example .env
+nano .env
+```
+
+You can use any text editor; `nano` is only an example.
+
+Enable the **Message Content Intent** under **Bot > Privileged Gateway Intents**
+in the [Discord Developer Portal](https://discord.com/developers/applications).
+
+5. Run the package:
 ```bash
 uv run python -m orbitron
 ```
-
-The current entry point prints a placeholder message; the Discord bot is not implemented yet.
 
 ## Code quality
 
