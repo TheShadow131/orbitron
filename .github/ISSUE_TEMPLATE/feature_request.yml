@@ -1,0 +1,78 @@
+name: Feature request
+description: Suggest an improvement to project.
+title: "[Feature]: "
+type: feature
+body:
+  - type: markdown
+    attributes:
+      value: Thank you for suggesting a new feature for the project. Please keep your
+       request clear and concise and follow the project guidelines.
+
+  - type: textarea
+    id: feature_description
+    attributes:
+      label: Feature description
+      description: Describe the feature you would like to see implemented.
+    validations:
+      required: true
+
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Motivation
+      description: Explain why this feature is important and what problem it solves.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: impact
+    attributes:
+      label: Impact
+      description: Select the areas of the project that will be impacted by this feature.
+      multiple: true
+      options:
+        - Core functionality
+        - Extensions functionality
+        - Services functionality
+        - User interface
+        - Documentation
+        - Testing
+        - Compatibility
+        - CI/CD
+        - Performance
+        - Accessibility
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: implementation_details
+    attributes:
+      label: Implementation details
+      description: Provide any details on how this feature could be implemented.
+    validations:
+      required: false
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Describe any alternative solutions or approaches you have considered.
+    validations:
+      required: false
+
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies
+      description: List any dependencies or prerequisites for this feature.
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional_information
+    attributes:
+      label: Additional information
+      description: Provide any additional context or information that may help in implementing this feature.
+    validations:
+      required: false
