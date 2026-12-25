@@ -11,7 +11,7 @@
 <!-- Describe the checks and tests performed, or explain why they were not run. -->
 
 ## Checks
-- [ ] I read the project guidelines and i follow it.
+- [ ] I have read the project guidelines and followed them.
 - [ ] The changes follow the project linters and format.
 - [ ] I have linked the related issues (if applicable).
 - [ ] I have updated the documentation (if applicable).
