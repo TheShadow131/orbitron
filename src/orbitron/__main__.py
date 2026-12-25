@@ -15,7 +15,7 @@ if __name__ == "__main__":
 
     token = getenv("DISCORD_TOKEN", None)
 
-    if token is None:
+    if token is None or not token.strip():
         raise ValueError("DISCORD_TOKEN environment variable not set")
 
     bot.run(token)
