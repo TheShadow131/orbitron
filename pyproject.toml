@@ -18,6 +18,16 @@ dev = [
     "ruff>=0.17.8",
 ]
 
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "ANN", "D"]
+ignore = ["D203", "D212"]
+
+[tool.mypy]
+python_version = "3.13"
+files = ["src"]
+strict = true
+warn_unused_configs = true
+
 [build-system]
 requires = ["uv_build>=0.12.17,<0.13.0"]
 build-backend = "uv_build"
